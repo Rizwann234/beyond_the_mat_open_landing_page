@@ -18,7 +18,9 @@
     submitBtn.disabled = true;
     submitBtn.textContent = 'Joining...';
 
-    const name = document.getElementById('name').value.trim();
+    const firstName = document.getElementById('first-name').value.trim();
+    const lastName = document.getElementById('last-name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
     const email = document.getElementById('email').value.trim();
 
     try {
@@ -30,7 +32,7 @@
 
       const newCount = current + 1;
       await window.storage.set('waitlist-count', String(newCount), true);
-      await window.storage.set('entry:' + Date.now(), JSON.stringify({ name, email }), true);
+      await window.storage.set('entry:' + Date.now(), JSON.stringify({ firstName, lastName, phone, email }), true);
 
       formBlock.style.display = 'none';
       confirmBlock.classList.add('show');

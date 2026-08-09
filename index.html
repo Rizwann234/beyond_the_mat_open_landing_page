@@ -29,7 +29,11 @@
 
   <div id="form-block">
     <form id="waitlist-form">
-      <input type="text" id="name" placeholder="Full name" required>
+      <div class="name-row">
+        <input type="text" id="first-name" placeholder="First name" required>
+        <input type="text" id="last-name" placeholder="Last name" required>
+      </div>
+      <input type="tel" id="phone" placeholder="Mobile number" required>
       <input type="email" id="email" placeholder="name@email.com" required>
       <button type="submit" id="submit-btn">Join the waitlist</button>
     </form>
